@@ -1,0 +1,8 @@
+{
+  "appId": "com.dimla.voterslip",
+  "appName": "ভোটার স্লিপ প্রো",
+  "webDir": ".",
+  "server": {
+    "androidScheme": "https"
+  }
+}
